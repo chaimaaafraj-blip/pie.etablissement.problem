@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Problème d’Établissement</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Problème d'Établissement</h1>
+    <p class="intro">
+      Nous voulons améliorer notre établissement ! Merci de remplir ce formulaire pour partager votre avis et proposer des solutions.
+    </p>
+    <img src="school.jpg" alt="Établissement scolaire" class="image-header">
+
+    <form id="formulaire">
+      <label>Nom :</label>
+      <input type="text" id="nom" placeholder="Votre nom" required>
+
+      <label>Prénom :</label>
+      <input type="text" id="prenom" placeholder="Votre prénom" required>
+
+      <label>Année scolaire :</label>
+      <select id="annee" required>
+        <option value="">-- Sélectionnez --</option>
+        <option>1ère année</option>
+        <option>2ème année</option>
+        <option>3ème année</option>
+      </select>
+
+      <label>Quel est le problème que vous avez trouvé dans notre établissement ?</label>
+      <textarea id="probleme" rows="4" placeholder="Décrivez le problème..." required></textarea>
+
+      <label>Tu trouves que l’absence de la bibliothèque est un vrai problème ?</label>
+      <select id="bibliotheque" required>
+        <option value="">-- Sélectionnez --</option>
+        <option>Oui</option>
+        <option>Non</option>
+        <option>Je ne sais pas</option>
+      </select>
+
+      <label>Propose des solutions pour résoudre ce problème :</label>
+      <textarea id="solution" rows="4" placeholder="Vos propositions..." required></textarea>
+
+      <button type="submit">Envoyer</button>
+    </form>
+
+    <div class="message" id="message"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
